@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Sabā'ik al-Subkī · سَبَائِكُ السُّبْكِيِّ (Tahzīb Mu‘īd al-Ni‘am)",
+  "short_name": "Sabā'ik al-Subkī",
+  "description": "Aplikasi Web Progresif (PWA) Dwibahasa Arab-Melayu bagi kitab Sabā'ik al-Subkī (Tahzīb Mu‘īd al-Ni‘am wa Mubīd al-Niqam) karya Imām Tāj al-Dīn al-Subkī, tahzīb Asy-Syeikh Muḥammad Aḥmad al-Rāsyid raḥimahumallāh.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8f5fc",
+  "theme_color": "#5b21b6",
+  "lang": "ms",
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

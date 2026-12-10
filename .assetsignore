@@ -1,0 +1,14 @@
+# Sekat aset sumber & fail mentah daripada dimuat naik ke Cloudflare Assets (selaras Fasal 72)
+sumber_arab/
+*.pdf
+/*.docx
+~$*.docx
+/*.png
+/*.txt
+/*.md
+START_LOCALHOST.bat
+wrangler.jsonc
+.gitignore
+.assetsignore
+.DS_Store
+Thumbs.db
