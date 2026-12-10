@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sabaik-al-subki-v5';
+const CACHE_NAME = 'sabaik-al-subki-v6';
 const CORE_ASSETS = [
   './',
   './index.html',
