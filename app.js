@@ -717,6 +717,7 @@
             </ul>
           ` : ''}
         </div>
+        ${st.id === 'm-s0' ? renderCoverGhilafFigureHtml() : ''}
         <div class="subtopic-blocks">${blocksHtml}</div>
         ${renderSubtopicFootnotesHtml(st)}
         ${isScaffold ? `
@@ -754,6 +755,10 @@
 
     container.querySelectorAll('.fn-sup-btn').forEach(btn => {
       btn.addEventListener('click', () => openFootnoteModal(parseInt(btn.dataset.fn, 10)));
+    });
+
+    container.querySelectorAll('[data-open-cover-lightbox]').forEach(btn => {
+      btn.addEventListener('click', () => openCoverLightbox(true));
     });
 
     container.querySelectorAll('[data-toggle-intisari]').forEach(btn => {
@@ -966,6 +971,7 @@
         <h3 class="sub-section-title">1. Rumusan &amp; Ringkasan Umum Bahagian &amp; Bab (Mukadimah – Khatimah)</h3>
         <div class="chapter-summary-grid">
           ${DATA.chapters.map((ch, ci) => renderChapterSummaryCard(ch, ci, true)).join('')}
+          ${renderSummaryCoverCardHtml()}
         </div>
         <h3 class="sub-section-title">2. Contoh Intipati Subtopik Pembuka (Pilih Bahagian/Bab di atas untuk semua Intisari)</h3>
       `;
@@ -1050,6 +1056,9 @@
         jumpToSubtopic(parseInt(btn.dataset.jumpCh, 10), parseInt(btn.dataset.jumpSt, 10));
       });
     });
+    box.querySelectorAll('[data-open-cover-lightbox]').forEach(btn => {
+      btn.addEventListener('click', () => openCoverLightbox(false));
+    });
 
     if (footerNav) {
       const prevBtn = isSplitF36 && f36Part === 'p2'
@@ -1080,18 +1089,70 @@
   }
 
   /* ================== MODULES & INFOGRAPHICS TAB ================== */
-  function openLightbox(idx) {
-    const inf = DATA.infographics[idx];
-    if (!inf) return;
-    state.lightboxTarget = inf;
-    $('#lightboxTitle').textContent = inf.title;
+  const COVER_LIGHTBOX_ITEM = {
+    title: "Kulit Hadapan & Tafsir Simbolik — Sabā'ik al-Subkī",
+    src: './images/kulit-ghilaf.jpg',
+    alt: "Kulit hadapan rasmi kitab Sabā'ik al-Subkī memaparkan lima kubah masjid bertingkat di atas palang jongkong berhias permata dan bulan sabit hingga purnama",
+    caption: '«النِّعْمَةُ إِذَا شُكِرَتْ قَرَّتْ، وَإِذَا كُفِرَتْ فَرَّتْ» — Lima kubah melambangkan kesatuan 73 lapisan jawatan umat di bawah syariat; palang jongkong permata (sabā’ik) melambangkan penyucian amanah tamadun; bulan sabit-purnama melambangkan panduan wahyu; dan jalur cahaya melambangkan tempaan ujian.',
+    targetCh: 0,
+    targetSt: 0,
+  };
+
+  function renderCoverGhilafFigureHtml() {
+    return `
+      <figure class="m0-ghilaf-figure">
+        <button type="button" class="m0-ghilaf-thumb-btn" data-open-cover-lightbox aria-label="Buka kulit hadapan rasmi Sabā'ik al-Subkī dalam saiz penuh">
+          <img src="${escHtml(COVER_LIGHTBOX_ITEM.src)}" alt="${escHtml(COVER_LIGHTBOX_ITEM.alt)}" width="832" height="1248" class="m0-ghilaf-img" decoding="async" />
+        </button>
+        <figcaption class="m0-ghilaf-caption">
+          <span class="m0-ghilaf-kicker">Kulit Rasmi Kitab · Lawḥah al-Ghilāf</span>
+          <p class="m0-ghilaf-ar" lang="ar" dir="rtl">«النِّعْمَةُ إِذَا شُكِرَتْ قَرَّتْ، وَإِذَا كُفِرَتْ فَرَّتْ»</p>
+          <p class="m0-ghilaf-desc">Paparan bersih kulit hadapan naskhah asal 2009 bersama tafsir simbolik lima kubah bertingkat, palang jongkong permata (<em>sabā’ik</em>), bulan sabit hingga purnama serta jalur ujian-pemurnian.</p>
+          <button type="button" class="m0-ghilaf-zoom-btn" data-open-cover-lightbox>Zum Kulit Penuh</button>
+        </figcaption>
+      </figure>
+    `;
+  }
+
+  function renderSummaryCoverCardHtml() {
+    return `
+      <aside class="chapter-sum-card summary-cover-card" aria-label="Kulit Hadapan Rasmi dan Tafsir Simbolik Sabā'ik al-Subkī">
+        <button type="button" class="summary-cover-thumb-btn" data-open-cover-lightbox aria-label="Zum kulit hadapan rasmi Sabā'ik al-Subkī">
+          <img src="${escHtml(COVER_LIGHTBOX_ITEM.src)}" alt="${escHtml(COVER_LIGHTBOX_ITEM.alt)}" width="832" height="1248" class="summary-cover-img" />
+        </button>
+        <div class="summary-cover-body">
+          <div class="module-num">Kulit Rasmi 2009 · Tafsir Simbolik</div>
+          <h3>Lima Kubah &amp; Jongkong Permata <em>Sabā’ik</em></h3>
+          <p class="summary-cover-ar" lang="ar" dir="rtl">«النِّعْمَةُ إِذَا شُكِرَتْ قَرَّتْ، وَإِذَا كُفِرَتْ فَرَّتْ»</p>
+          <p class="chapter-sum-overview">Lima kubah bertingkat melambangkan kesatuan 73 jawatan umat di bawah syariat, disangga palang jongkong permata (<em>sabā’ik</em> — amanah tamadun yang dimurnikan), bulan sabit-purnama panduan wahyu serta jalur tempaan ujian.</p>
+          <div class="chapter-sum-actions">
+            <button type="button" class="ctrl-btn primary" data-jump-ch="0" data-jump-st="0">Buka M.0 di Pembaca</button>
+            <button type="button" class="ctrl-btn" data-open-cover-lightbox>Zum Penuh</button>
+          </div>
+        </div>
+      </aside>
+    `;
+  }
+
+  function openLightboxPayload(item, hideJump = false) {
+    if (!item) return;
+    state.lightboxTarget = item;
+    $('#lightboxTitle').textContent = item.title;
     const img = $('#lightboxImg');
-    img.src = inf.src;
-    img.alt = inf.title;
-    $('#lightboxCaption').innerHTML = formatRichSnippet(inf.caption);
+    img.src = item.src;
+    img.alt = item.alt || item.title;
+    $('#lightboxCaption').innerHTML = formatRichSnippet(item.caption);
     const jumpBtn = $('#lightboxJumpBtn');
-    if (jumpBtn) jumpBtn.hidden = typeof inf.targetCh !== 'number';
+    if (jumpBtn) jumpBtn.hidden = hideJump || typeof item.targetCh !== 'number';
     openDialog($('#lightboxModal'));
+  }
+
+  function openCoverLightbox(fromReader = false) {
+    openLightboxPayload(COVER_LIGHTBOX_ITEM, fromReader);
+  }
+
+  function openLightbox(idx) {
+    openLightboxPayload(DATA.infographics[idx], false);
   }
 
   function renderInfographics() {

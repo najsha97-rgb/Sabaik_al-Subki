@@ -7,7 +7,7 @@ window.SABAIK_SUBKI_DATA = {
     "author": "Imām Tāj al-Dīn al-Subkī · Tahzīb Muḥammad Aḥmad al-Rāsyid",
     "publisher": "Web-PWA Dwibahasa Arab-Melayu · Kebajikan & Pengajian Ilmu (Naskhah 2009)",
     "credit": "Suntingan dan susunan web-PWA oleh: @Nagieb.SY",
-    "totalWords": 32624,
+    "totalWords": 32789,
     "totalFootnotes": 165,
     "totalSubtopics": 26,
     "totalQuotes": 24,
@@ -252,12 +252,13 @@ window.SABAIK_SUBKI_DATA = {
           "keyPoints": [
             "Judul tahzib *Sabā'ik al-Subkī* merujuk kepada karya agung *Mu‘īd al-Ni‘am wa Mubīd al-Niqam* karangan Imām Tāj al-Dīn ‘Abd al-Wahhāb al-Subkī rahimahullah (wafat tahun 771 H).",
             "Teks rujukan asal ditahkik, disemak baris, dan diulas oleh tiga tokoh sarjana: Muḥammad ‘Alī al-Najjār, Abū Zayd Syalabī, dan Muḥammad Abū al-‘Uyūn.",
-            "Pemurnian (*tahzib*) dilaksanakan oleh Muḥammad Aḥmad al-Rāsyid agar menepati piawaian pemikiran perancangan dakwah kontemporari."
+            "Pemurnian (*tahzib*) dilaksanakan oleh Muḥammad Aḥmad al-Rāsyid agar menepati piawaian pemikiran perancangan dakwah kontemporari.",
+            "Huraian simbolik kulit hadapan (*Lawḥah al-Ghilāf*) menghuraikan makna lima kubah bertingkat, jongkong permata *sabā'ik*, bulan sabit hingga purnama, dan jalur ujian-pemurnian di bawah moto syukur: «النِّعْمَةُ إِذَا شُكِرَتْ قَرَّتْ، وَإِذَا كُفِرَتْ فَرَّتْ»."
           ],
           "footnoteNums": [
             1
           ],
-          "wordCount": 76,
+          "wordCount": 241,
           "blocks": [
             {
               "type": "h3",
@@ -266,6 +267,18 @@ window.SABAIK_SUBKI_DATA = {
             {
               "type": "p",
               "text": "*Sabā'ik al-Subkī* ialah pemurnian (*tahzib*) bagi kitab *Mu‘īd al-Ni‘am wa Mubīd al-Niqam* karya al-Syeikh al-Imām Qāḍī al-Quḍāh Tāj al-Dīn ‘Abd al-Wahhāb al-Subkī rahimahullah yang wafat pada tahun 771 H. Kitab asal tersebut telah ditahkik, disemak ketepatan teksnya, serta diberikan catatan ulasan oleh Muḥammad ‘Alī al-Najjār, Abū Zayd Syalabī, dan Muḥammad Abū al-‘Uyūn. Seterusnya, urusan pentahzibannya agar menepati piawaian pemikiran perancangan dakwah telah disempurnakan oleh Muḥammad Aḥmad al-Rāsyid [1]."
+            },
+            {
+              "type": "h3",
+              "text": "Lawḥah al-Ghilāf: Tafsir Simbolik Kulit Hadapan"
+            },
+            {
+              "type": "quote",
+              "text": "«Al-Ni‘mah idhā syukirat qarrat, wa idhā kufirat farrat.» — Nikmat apabila disyukuri akan kekal menetap, dan apabila dikufuri akan lari menghilang. (Nota editor: Edisi cetakan asal 2009 menampilkan rekaan kulit kaligrafi tanpa baris epigraf bercetak yang berasingan; moto Arab ini merumuskan paksi syukur kitab Imam al-Subkī rahimahullah.)"
+            },
+            {
+              "type": "p",
+              "text": "Lima kubah masjid bertingkat (keemasan, biru-turkois, putih mutiara dan kuning terang) melambangkan kesatuan 73 lapisan kepimpinan serta jawatan umat yang bernaung di bawah payung syariat dan masjid. Setiap kubah bertapak pada palang jongkong bertatah permata (*sabā'ik* — bentuk jamak bagi *sabīkah*, iaitu jongkong logam mulia yang dilebur dan dibersihkan daripada karat) sebagai simbol bahawa keutuhan amanah tamadun menuntut penulenan akhlak (*tahzib* dan *tarbiah*). Bulan sabit hingga purnama penuh di puncak melambangkan cahaya petunjuk wahyu yang menyempurnakan amanah syukur, manakala jalur cahaya perak serta lingkaran keemasan-delima menggambarkan tempaan ujian (*balā'* dan *ikhtibār*) yang memisahkan emas tulen daripada sanga — selaras dengan penutup kitab tentang 16 faedah ujian."
             }
           ],
           "arabicBlocks": [
@@ -276,6 +289,18 @@ window.SABAIK_SUBKI_DATA = {
             {
               "type": "p",
               "ar": "سَبَائِكُ السُّبْكِيِّ، وَهُوَ تَهْذِيبٌ لِكِتَابِ «مُعِيدِ النِّعَمِ وَمُبِيدِ النِّقَمِ» لِلشَّيْخِ الإِمَامِ قَاضِي القُضَاةِ تَاجِ الدِّينِ عَبْدِ الوَهَّابِ السُّبْكِيِّ، المُتَوَفَّى سَنَةَ ٧٧١ هـ.\nحَقَّقَهُ وَضَبَطَهُ وَعَلَّقَ عَلَيْهِ: مُحَمَّد عَلِي النَّجَّار، وَأَبُو زَيْد شَلَبِي، وَمُحَمَّد أَبُو العُيُون.\nوَتَوَلَّى تَهْذِيبَهُ بِمَا يَتَوَافَقُ مَعَ مَعَايِيرِ فِكْرِ التَّخْطِيطِ الدَّعَوِيِّ: مُحَمَّد أَحْمَد الرَّاشِد."
+            },
+            {
+              "type": "h3",
+              "ar": "لَوْحَةُ الغِلَافِ — الدَّلَالَةُ الرَّمْزِيَّةُ لِغِلَافِ الكِتَابِ"
+            },
+            {
+              "type": "quote",
+              "ar": "«النِّعْمَةُ إِذَا شُكِرَتْ قَرَّتْ، وَإِذَا كُفِرَتْ فَرَّتْ»\n(مَلْحُوظَةٌ تَحْرِيرِيَّةٌ: جَاءَ غِلَافُ الطَّبْعَةِ الأَصْلِيَّةِ لِعَامِ ٢٠٠٩م بِخَطٍّ وَزَخْرَفَةٍ فَنِّيَّةٍ دُونَ سَطْرِ شِعَارٍ مَطْبُوعٍ مُنْفَصِلٍ، وَهَذِهِ الحِكْمَةُ النَّبَوِيَّةُ الأَثَرِيَّةُ تَجْمَعُ مِحْوَرَ الشُّكْرِ فِي كِتَابِ الإِمَامِ السُّبْكِيِّ رَحِمَهُ اللهُ)."
+            },
+            {
+              "type": "p",
+              "ar": "تَرْمُزُ القِبَابُ المَسْجِدِيَّةُ الخَمْسُ المُتَدَرِّجَةُ (الذَّهَبِيَّةُ وَالزَّرْقَاءُ الفَيْرُوزِيَّةُ وَالبَيْضَاءُ اللُّؤْلُؤِيَّةُ وَالصَّفْرَاءُ السَّاطِعَةُ) إِلَى وَحْدَةِ طَبَقَاتِ الأُمَّةِ وَالمَسْؤُولِيَّاتِ الثَّلَاثِ وَالسَّبْعِينَ تَحْتَ ظِلِّ الشَّرِيعَةِ وَالمَسْجِدِ. وَتَسْتَنِدُ كُلُّ قُبَّةٍ إِلَى عَوَارِضَ وَسَبَائِكَ مُرَصَّعَةٍ بِالجَوَاهِرِ — إِذِ السَّبَائِكُ جَمْعُ سَبِيكَةٍ وَهِيَ القِطْعَةُ المُذَوَّبَةُ المُصَفَّاةُ مِنَ الشَّوَائِبِ وَالصَّدَأِ — إِشَارَةً إِلَى أَنَّ ثَبَاتَ الحَضَارَةِ وَالأَمَانَةِ لَا يَقُومُ إِلَّا بِتَصْفِيَةِ الأَخْلَاقِ تَهْذِيبًا وَتَرْبِيَةً. وَيَدُلُّ الهِلَالُ وَالبَدْرُ فِي القِمَّةِ عَلَى إِشْرَاقِ الوَحْيِ الَّذِي يُتِمُّ نِعْمَةَ الشُّكْرِ، بَيْنَمَا تُعَبِّرُ الأَشْرِطَةُ الفِضِّيَّةُ وَالدَّوَائِرُ المُتَوَهِّجَةُ عَنِ البَلَاءِ وَالِاخْتِبَارِ الَّذِي يُمَحِّصُ الذَّهَبَ الخَالِصَ مِنَ الخَبَثِ؛ اتِّسَاقًا مَعَ خَاتِمَةِ الكِتَابِ فِي سِتَّ عَشْرَةَ فَائِدَةً لِلْبَلَاءِ."
             }
           ]
         },
