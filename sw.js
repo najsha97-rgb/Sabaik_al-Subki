@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sabaik-al-subki-v6-drawer-tts3';
+const CACHE_NAME = 'sabaik-al-subki-v6-drawer-tts5';
 const CORE_ASSETS = [
   './',
   './index.html',
