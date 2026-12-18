@@ -169,7 +169,7 @@ window.SABAIK_SUBKI_DATA = {
       "id": "inf-08",
       "src": "./images/infografik-08.png",
       "title": "Infografik 08 · Jalan Taubat & 16 Faedah Balā’ (al-‘Izz bin ‘Abd al-Salām)",
-      "caption": "Penutup kitab yang memaparkan muhasabah punca hilangnya nikmat, hakikat dunia penjara mukmin, dan 16 hikmah ujian.",
+      "caption": "Penutup buku yang memaparkan muhasabah punca hilangnya nikmat, hakikat dunia penjara mukmin, dan 16 hikmah ujian.",
       "targetCh": 3,
       "targetSt": 4
     }
@@ -245,10 +245,10 @@ window.SABAIK_SUBKI_DATA = {
           "num": "M.0",
           "page": 3,
           "section": "muqaddimat",
-          "title": "Muka Tajuk Kitab Sabā'ik al-Subkī (Tahzīb Mu‘īd al-Ni‘am wa Mubīd al-Niqam)",
+          "title": "Muka Tajuk Buku Sabā'ik al-Subkī (Tahzīb Mu‘īd al-Ni‘am wa Mubīd al-Niqam)",
           "titleAr": "صَفْحَةُ العُنْوَانِ — سَبَائِكُ السُّبْكِيِّ",
           "status": "complete",
-          "summary": "Memaparkan halaman judul rasmi kitab *Sabā'ik al-Subkī*, iaitu karya pemurnian (*tahzib*) oleh Muḥammad Aḥmad al-Rāsyid terhadap kitab klasik *Mu‘īd al-Ni‘am wa Mubīd al-Niqam* karya Imām Qāḍī al-Quḍāh Tāj al-Dīn ‘Abd al-Wahhāb al-Subkī (w. 771 H) berserta barisan para pentahkiknya.",
+          "summary": "Memaparkan halaman judul rasmi buku *Sabā'ik al-Subkī*, iaitu karya pemurnian (*tahzib*) oleh Muḥammad Aḥmad al-Rāsyid terhadap kitab klasik *Mu‘īd al-Ni‘am wa Mubīd al-Niqam* karya Imām Qāḍī al-Quḍāh Tāj al-Dīn ‘Abd al-Wahhāb al-Subkī (w. 771 H) berserta barisan para pentahkiknya.",
           "keyPoints": [
             "Judul tahzib *Sabā'ik al-Subkī* merujuk kepada karya agung *Mu‘īd al-Ni‘am wa Mubīd al-Niqam* karangan Imām Tāj al-Dīn ‘Abd al-Wahhāb al-Subkī rahimahullah (wafat tahun 771 H).",
             "Teks rujukan asal ditahkik, disemak baris, dan diulas oleh tiga tokoh sarjana: Muḥammad ‘Alī al-Najjār, Abū Zayd Syalabī, dan Muḥammad Abū al-‘Uyūn.",
@@ -3656,7 +3656,7 @@ window.SABAIK_SUBKI_DATA = {
             },
             {
               "type": "h3",
-              "text": "Khatimah: Permohonan Afiat dan Doa Penutup Kitab"
+              "text": "Khatimah: Permohonan Afiat dan Doa Penutup Buku"
             },
             {
               "type": "p",

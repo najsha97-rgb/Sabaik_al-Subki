@@ -1177,7 +1177,7 @@
   const COVER_LIGHTBOX_ITEM = {
     title: "Kulit Hadapan & Tafsir Simbolik — Sabā'ik al-Subkī",
     src: './images/kulit-ghilaf.jpg',
-    alt: "Kulit hadapan rasmi kitab Sabā'ik al-Subkī memaparkan lima kubah masjid bertingkat di atas palang jongkong berhias permata dan bulan sabit hingga purnama",
+    alt: "Kulit hadapan rasmi buku Sabā'ik al-Subkī memaparkan lima kubah masjid bertingkat di atas palang jongkong berhias permata dan bulan sabit hingga purnama",
     caption: '«النِّعْمَةُ إِذَا شُكِرَتْ قَرَّتْ، وَإِذَا كُفِرَتْ فَرَّتْ» — Lima kubah melambangkan kesatuan 73 lapisan jawatan umat di bawah syariat; palang jongkong permata (sabā’ik) melambangkan penyucian amanah tamadun; bulan sabit-purnama melambangkan panduan wahyu; dan jalur cahaya melambangkan tempaan ujian.',
     targetCh: 0,
     targetSt: 0,
@@ -1190,7 +1190,7 @@
           <img src="${escHtml(COVER_LIGHTBOX_ITEM.src)}" alt="${escHtml(COVER_LIGHTBOX_ITEM.alt)}" width="832" height="1248" class="m0-ghilaf-img" decoding="async" />
         </button>
         <figcaption class="m0-ghilaf-caption">
-          <span class="m0-ghilaf-kicker">Kulit Rasmi Kitab · Lawḥah al-Ghilāf</span>
+          <span class="m0-ghilaf-kicker">Kulit Rasmi Buku · Lawḥah al-Ghilāf</span>
           <p class="m0-ghilaf-ar" lang="ar" dir="rtl">«النِّعْمَةُ إِذَا شُكِرَتْ قَرَّتْ، وَإِذَا كُفِرَتْ فَرَّتْ»</p>
           <p class="m0-ghilaf-desc">Paparan bersih kulit hadapan naskhah asal 2009 bersama tafsir simbolik lima kubah bertingkat, palang jongkong permata (<em>sabā’ik</em>), bulan sabit hingga purnama serta jalur ujian-pemurnian.</p>
           <button type="button" class="m0-ghilaf-zoom-btn" data-open-cover-lightbox>Zum Kulit Penuh</button>
@@ -1308,6 +1308,12 @@
         <ul>
           ${p.actionKeys.map(k => `<li>${formatRichSnippet(k)}</li>`).join('')}
         </ul>
+      </div>
+      <div class="doc-download-row" style="margin-top:0.25rem;">
+        <a href="./Gagasan_Ummah_Fadhilah_Kuasa_Nasional_dan_PBI.pdf" target="_blank" rel="noopener" class="doc-pill-btn gold">
+          ${svgIcon('i-file', 'ic ic-sm')}
+          <span><strong>Dokumen Am PDF (.pdf · 425 KB)</strong><small>Gagasan Ummah Fadhilah, Kuasa Nasional &amp; Peradaban Baru Islam</small></span>
+        </a>
       </div>
       <div class="panel-footer-nav panel-footer-modal">
         <button type="button" class="ctrl-btn" id="peradabanHomeBtn" title="Tutup &amp; Kembali ke Paparan Utama (Home)" aria-label="Kembali ke Paparan Utama (Home)">

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sabaik-al-subki-v6-drawer-r2';
+const CACHE_NAME = 'sabaik-al-subki-v6-drawer-r2-pbi-buku';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -33,6 +33,7 @@ const CORE_ASSETS = [
   './audio/sepohon-kayu.mp3',
   './audio/teman-sejati.mp3',
   './audio/al-fatih-1453.mp3',
+  './Gagasan_Ummah_Fadhilah_Kuasa_Nasional_dan_PBI.pdf',
 ];
 
 self.addEventListener('install', (event) => {
